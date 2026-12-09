@@ -3,6 +3,7 @@
   --bg-2: #0e1118;
   --surface: rgba(255, 255, 255, 0.045);
   --surface-2: rgba(255, 255, 255, 0.06);
+  --popover: rgba(22, 26, 35, 0.97);
   --border: rgba(255, 255, 255, 0.09);
   --text: #eef0f4;
   --muted: #99a0ad;
@@ -22,6 +23,7 @@
   --bg-2: #eef1f5;
   --surface: #ffffff;
   --surface-2: #f7f8fa;
+  --popover: #ffffff;
   --border: #e6e8ec;
   --text: #15181d;
   --muted: #5c6573;
@@ -416,7 +418,7 @@ h3 {
   padding: 13px;
   border: 1px solid var(--border);
   border-radius: 14px;
-  background: var(--surface);
+  background: var(--popover);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   box-shadow: var(--shadow);
